@@ -93,9 +93,7 @@ Every effort should be made to ensure that the items calibrated or tested will b
 
 \begin{itemize}
 
-\item Ensure that a report in electronic format is acceptable to the client.
-
-\item The electronic report file shall be signed (~see procedure in \S\ref{sss:electronic_signatures}~) and a record of this signing process shall be saved in the central file system (~see~\S\ref{ss:central_file_system}~). 
+\item A record of this checking process shall be saved in the central file system (~see~\S\ref{ss:central_file_system}~). 
 
 \item Sufficient information about the data and documents used to create the report shall be retained in the section file system to allow the report to be recreated (~see~\S\ref{ss:section_file_systems}~). 
    
@@ -103,10 +101,16 @@ Every effort should be made to ensure that the items calibrated or tested will b
 
 \item The following message should be provided to the client with the report (make appropriate replacements for \textit{<report ID>} and  \textit{<checksum>}):
 \begin{quote}
-MSL's electronic calibration, test and measurement reports are produced in the same format as paper reports, but are provided as electronic files (PDF format). Distributing electronic reports carries with it a small risk that the file may become corrupted, or inadvertently changed somehow, after it has left MSL. To address this, we provide what is called an MD5 checksum, which allows the integrity of a file to be checked. You can use the MD5 checksum to make sure that the file you receive is valid. MSL Technical Guide 43 explains how to do this (online: \url{https://www.measurement.govt.nz/download/55}).
+MSL's calibration, test and measurement reports are electronic files (PDF format). Distributing electronic reports carries with it a small risk that the file may become corrupted, or inadvertently changed somehow, after it has left MSL. To address this, we provide what is called an SHA-256 checksum, which allows the integrity of the file to be checked. You can use the SHA-256 checksum to make sure that the file you receive is valid. MSL Technical Guide 43 explains how to do this (online: \url{https://www.measurement.govt.nz/download/55}).
 
 \vspace{\baselineskip}
-The MD5 checksum for report \textit{<report ID>} is:   \textit{<checksum>} 
+The SHA-256 checksum for report \textit{<report ID>} is:   \textit{<checksum>}
+\vspace{\baselineskip}
+To help us continuously improve our service, we invite you to provide feedback on this job.
+\vspace{\baselineskip}
+You can complete our feedback form at:
+(online: \url{https://www.measurement.govt.nz/customer-feedback})
+
 \end{quote}
 
 \item Clients may request other calibration information in electronic format, such as an Excel spreadsheet. Such information may be provided, but only after the report has been issued. The electronic data provided must be checked with the same care given to written reports. Moreover, it should be made clear to the client that the report remains the authoritative document. 
